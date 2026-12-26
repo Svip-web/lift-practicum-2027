@@ -57,14 +57,18 @@ main > * {
 }
 
 /* Poster */
-.poster { position: relative; padding: calc(60 * var(--u)) 0 calc(24 * var(--u)); }
+.poster { padding-bottom: calc(24 * var(--u)); }
 .format {
-  position: absolute; inset: 0 var(--edge) auto; height: calc(44 * var(--u));
-  padding-top: calc(5 * var(--u)); border-bottom: 1px solid;
-  display: flex; align-items: center; gap: calc(9 * var(--u));
+  position: relative; margin: 0 var(--edge) calc(16 * var(--u));
+  padding: calc(11 * var(--u)) 0 calc(10 * var(--u)) calc(16 * var(--u));
+  border-bottom: 1px solid;
   font-size: calc(14 * var(--u)); font-weight: 500; letter-spacing: -.019em;
 }
-.format::before { content: ""; width: calc(7 * var(--u)); height: calc(7 * var(--u)); background: url(./assets/dot.svg) center / contain no-repeat; }
+.format::before {
+  content: ""; position: absolute; left: 0; top: calc(17 * var(--u));
+  width: calc(7 * var(--u)); height: calc(7 * var(--u)); background: url(./assets/dot.svg) center / contain no-repeat;
+}
+.format b { display: block; font-size: calc(16 * var(--u)); }
 h1, .display, .day h3 { font: 500 1em/1 var(--display); letter-spacing: -.03em; white-space: nowrap; }
 h1 {
   font-size: calc(44 * var(--u)); line-height: 1.2; letter-spacing: -.0325em;
