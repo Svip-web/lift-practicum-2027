@@ -91,7 +91,10 @@ h1 > * { display: block; }
   display: flex; align-items: center; position: relative; isolation: isolate;
   height: calc(204 * var(--u)); background: var(--ink); color: var(--paper);
 }
-.solo-cover .crop { z-index: -2; }
+.solo-cover .crop {
+  z-index: -2;
+  background: radial-gradient(ellipse 65% 140% at 81% 52%, #987b6a, #4b3d3a 49%, #211f21 90%);
+}
 .solo-cover::before {
   content: ""; position: absolute; inset: 0; z-index: -1;
   background: linear-gradient(90deg, #100f0fba, #100f0f55 40%, transparent 59%);
@@ -406,6 +409,7 @@ body:has(.registration input:focus) .dock { display: none; }
     animation: portrait-in 1.25s cubic-bezier(.2,.74,.27,1) backwards;
     transform-origin: center 30%;
   }
+  .solo-cover .crop img { transform-origin: center 13%; }
   .day.arrived h3, .who li.arrived, .checklists article.arrived, .reviews .window.arrived {
     animation: arrive .48s cubic-bezier(.18,.68,.21,1) backwards;
   }
